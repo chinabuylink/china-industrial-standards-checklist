@@ -14,6 +14,7 @@ These files are working documents for buyers, importers, engineers and procureme
 | [5-dimension supplier verification framework](checklists/5-dimension-supplier-verification-framework.md) | You are qualifying who the supplier is, separately from what documents they sent | Public listing, claimed profile, identity verification, manufacturer confirmation, commercial relationship |
 | [Industrial dehumidifier RFQ spec sheet](checklists/industrial-dehumidifier-rfq-spec-sheet.md) | You need comparable capacity, refrigerant, airflow, IP rating and power supply | Rating condition beside every L/day figure, electrical version, drainage and controls |
 | [Containerized BESS sourcing checklist](checklists/containerized-bess-sourcing-checklist.md) | You are comparing containerized battery storage offers | Cell identity, usable energy, UL 9540 / UL 9540A, IEC 62619, UN 38.3, thermal management, BMS/EMS, FAT |
+| [Industrial rubber & hydraulic seals RFQ checklist](checklists/industrial-rubber-hydraulic-seals-rfq-checklist.md) | You are specifying NBR, HNBR, FKM, EPDM or PTFE O-rings and hydraulic seals | Service fluid, temperature/pressure, ISO 3601 size and grade, ASTM D2000 callout, batch COA and mold tooling |
 
 ## How to use this during supplier qualification
 
