@@ -2,7 +2,7 @@
 
 Engineering-grade B2B checklists for verifying **ISO**, **CE**, **ASTM** and **IEC** references when sourcing industrial equipment from China.
 
-Maintained by [ChinaBuyLink](https://chinabuylink.com/), a structured directory of Chinese industrial manufacturers and a non-ecommerce multi-product RFQ platform. The directory covers 235+ manufacturers, 810+ product specifications, 14 industrial sectors and 13 engineering sourcing guides.
+Maintained by [ChinaBuyLink](https://chinabuylink.com/), a structured directory of Chinese industrial manufacturers and a non-ecommerce multi-product RFQ platform. The directory organizes supplier profiles and product specifications by industrial sector, and publishes engineering sourcing guides for overseas buyers.
 
 These files are working documents for buyers, importers, engineers and procurement teams. They do not replace the current published standard, a destination-market legal requirement, or a qualified inspection. Confirm every certificate, test report and rating against the issuing body and the quoted model before ordering.
 
