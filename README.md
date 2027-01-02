@@ -15,6 +15,7 @@ These files are working documents for buyers, importers, engineers and procureme
 | [Industrial dehumidifier RFQ spec sheet](checklists/industrial-dehumidifier-rfq-spec-sheet.md) | You need comparable capacity, refrigerant, airflow, IP rating and power supply | Rating condition beside every L/day figure, electrical version, drainage and controls |
 | [Containerized BESS sourcing checklist](checklists/containerized-bess-sourcing-checklist.md) | You are comparing containerized battery storage offers | Cell identity, usable energy, UL 9540 / UL 9540A, IEC 62619, UN 38.3, thermal management, BMS/EMS, FAT |
 | [Industrial rubber & hydraulic seals RFQ checklist](checklists/industrial-rubber-hydraulic-seals-rfq-checklist.md) | You are specifying NBR, HNBR, FKM, EPDM or PTFE O-rings and hydraulic seals | Service fluid, temperature/pressure, ISO 3601 size and grade, ASTM D2000 callout, batch COA and mold tooling |
+| [Industrial RFQ engineering & comparison checklist](checklists/industrial-rfq-engineering-checklist.md) | You are issuing an industrial RFQ and normalizing factory quotes side by side | Governing STEP/PDF drawings, standards with edition year, EN 10204 3.1/ISO 2768, deviation table, Incoterms and FAT/SAT |
 
 ## How to use this during supplier qualification
 
